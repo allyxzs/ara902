@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="#f4ead2"/>
+<text x="24" y="38" font-family="Georgia,serif" font-size="21" fill="#4a3418">ARA 902 · Distribuição dos resultados simulados</text>
+<text x="24" y="60" font-family="monospace" font-size="12" fill="#7a5c2e">n=10000 · seed=902 · p10=2499 · p50=24052 · p90=42506 · modelo de brinquedo, não é previsão real</text>
+<rect x="70.0" y="348.1" width="55.3" height="1.9" fill="#b03a2e" opacity="0.9"/>
+<text x="99.2" y="342.1" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">21</text>
+<rect x="128.3" y="339.0" width="55.3" height="11.0" fill="#b03a2e" opacity="0.9"/>
+<text x="157.5" y="333.0" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">125</text>
+<rect x="186.7" y="307.4" width="55.3" height="42.6" fill="#b03a2e" opacity="0.9"/>
+<text x="215.8" y="301.4" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">483</text>
+<rect x="245.0" y="247.3" width="55.3" height="102.7" fill="#2e6f5e" opacity="0.9"/>
+<text x="274.2" y="241.3" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">1163</text>
+<rect x="303.3" y="167.2" width="55.3" height="182.8" fill="#2e6f5e" opacity="0.9"/>
+<text x="332.5" y="161.2" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">2070</text>
+<rect x="361.7" y="110.0" width="55.3" height="240.0" fill="#2e6f5e" opacity="0.9"/>
+<text x="390.8" y="104.0" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">2718</text>
+<rect x="420.0" y="155.9" width="55.3" height="194.1" fill="#2e6f5e" opacity="0.9"/>
+<text x="449.2" y="149.9" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">2198</text>
+<rect x="478.3" y="265.3" width="55.3" height="84.7" fill="#2e6f5e" opacity="0.9"/>
+<text x="507.5" y="259.3" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">959</text>
+<rect x="536.7" y="330.1" width="55.3" height="19.9" fill="#2e6f5e" opacity="0.9"/>
+<text x="565.8" y="324.1" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">225</text>
+<rect x="595.0" y="347.1" width="55.3" height="2.9" fill="#2e6f5e" opacity="0.9"/>
+<text x="624.2" y="341.1" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">33</text>
+<rect x="653.3" y="349.6" width="55.3" height="0.4" fill="#2e6f5e" opacity="0.9"/>
+<text x="682.5" y="343.6" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">4</text>
+<rect x="711.7" y="349.9" width="55.3" height="0.1" fill="#2e6f5e" opacity="0.9"/>
+<text x="740.8" y="343.9" font-family="monospace" font-size="10" fill="#4a3418" text-anchor="middle">1</text>
+<line x1="255.1" y1="96" x2="255.1" y2="350" stroke="#4a3418" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="255.1" y="90" font-family="monospace" font-size="11" fill="#4a3418" text-anchor="middle">zero</text>
+<line x1="70" y1="350" x2="770" y2="350" stroke="#4a3418" stroke-width="2"/>
+<text x="70" y="372" font-family="monospace" font-size="11" fill="#7a5c2e">-33842</text>
+<text x="770" y="372" font-family="monospace" font-size="11" fill="#7a5c2e" text-anchor="end">94169</text>
+<text x="24" y="404" font-family="monospace" font-size="11" fill="#7a5c2e">prob. de resultado positivo nas premissas: 92.3% · vermelho = faixas até zero</text>
+</svg>
